@@ -38,6 +38,7 @@ Estas funcionalidades son; hospitalización, en la que como veterinario podrás 
 	- Tratamiento
 	- Vet**
 	- PrecioTotal
+	- Estado: HOSPITALIZADO, ALTA
 
 6. ESTANCIA
 	- Pet**
