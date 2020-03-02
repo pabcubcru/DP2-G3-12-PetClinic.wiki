@@ -11,12 +11,13 @@
 	- Producto*
 	- Nº de productos
 	- FechaPedido
+        - Estado: ENPROCESO, RECIBIDO
 
 3. PRODUCTO
 	- Nombre
 	- Precio
 	- Descuento*
-	- Cantidad
+	- Stock
 
 4. DESCUENTO
 	- Porcentaje
