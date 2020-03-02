@@ -11,7 +11,7 @@
 	- Producto*
 	- Nº de productos
 	- FechaPedido
-        - Estado: ENPROCESO, RECIBIDO
+	- Estado: ENPROCESO, RECIBIDO
 
 3. PRODUCTO
 	- Nombre
