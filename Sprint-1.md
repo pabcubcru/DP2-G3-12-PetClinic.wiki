@@ -57,127 +57,127 @@ Estas funcionalidades son; hospitalización, en la que como veterinario podrás 
 CUANDO rellena todos los campos obligatorios y pulsa el botón de confirmación ENTONCES avanza a la siguiente página.
 - Negativo: DADO un administrador que quiere hacer un pedido
  CUANDO deja en blanco el campo de número de productos y pulsa el botón de confirmación, ENTONCES salta un mensaje de error indicando que no puede dejarlo en blanco.
-1. Como administrador quiero poder modificar el estado para actualizar la información.
+2. Como administrador quiero poder modificar el estado para actualizar la información.
 - Positivo: DADO un administrador que quiere modificar el estado de un pedido
 CUANDO rellena el campo correctamente 
 ENTONCES queda actualizado el estado del pedido.
 - Negativo: DADO un administrador que quiere modificar el estado de un pedido
 CUANDO rellena incorrectamente este campo
 ENTONCES salta un error de este campo.
-1. Como administrador quiero añadir productos que estén en stock a la tienda para ponerlo en venta.
+3. Como administrador quiero añadir productos que estén en stock a la tienda para ponerlo en venta.
 - Positivo: DADO un administrador que quiere añadir un producto 
 CUANDO rellena todos los campos obligatorios y pulsa el botón de confirmación
 ENTONCES avanza a la siguiente página.
 - Negativo: DADO un administrador que quiere añadir un producto 
 CUANDO rellena no rellena uno de los campos obligatorios y pulsa el botón de confirmación
 ENTONCES se envía un mensaje de error al campo no rellenado.
-1. Como administrador quiero poder aplicar descuentos a los productos para el beneficio del cliente.
+4. Como administrador quiero poder aplicar descuentos a los productos para el beneficio del cliente.
 - Positivo: DADO un administrador que quiere aplicar un descuento a un producto
 CUANDO rellena todos los campos obligatorios correctamente y pulsa el botón de confirmación
 ENTONCES avanza a la siguiente página.
 - Negativo: DADO un administrador que quiere aplicar un descuento a un producto
 CUANDO no rellena uno o varios campos obligatorios y pulsa el botón de confirmación
 ENTONCES se envía un mensaje de error a el/los campos no rellenados.
-1. Como administrador quiero poder añadir un producto nuevo para ponerlo a la venta.
+5. Como administrador quiero poder añadir un producto nuevo para ponerlo a la venta.
 - Positivo: DADO un administrador que quiere añadir un producto nuevo a la venta
 CUANDO rellena todos los campos correctamente y pulsa el botón de confirmación
 ENTONCES avanza a la siguiente página.
 - Negativo:  DADO un administrador que quiere añadir un producto nuevo a la venta
 CUANDO no rellena todos los campos correctamente y pulsa el botón de confirmación
 ENTONCES salta un error en el campo o los campos rellenados incorrectamente.
-1. Como administrador quiero poder modificar el precio de un producto para mi beneficio.
+6. Como administrador quiero poder modificar el precio de un producto para mi beneficio.
 - Positivo: DADO un administrador que quiere modificar el precio  a un producto
 CUANDO rellena el campo del precio correctamente y pulsa el botón de confirmación
 ENTONCES avanza a la siguiente página.
 - Negativo: DADO un administrador que quiere modificar el precio  a un producto
 CUANDO no rellena correctamente o deja en blanco el campo del precio y pulsa el botón de confirmación
 ENTONCES se envía un mensaje de error al campo del precio.
-1. Como administrador quiero poder borrar un producto para que deje de estar a la venta.
+7. Como administrador quiero poder borrar un producto para que deje de estar a la venta.
 - Positivo: DADO un administrador que quiere borrar un producto del mercado
 CUANDO dicho producto no tiene ningún pedido “EN PROGRESO”
 ENTONCES ese producto queda eliminado del mercado.
 - Negativo: DADO un administrador que quiere borrar un producto del mercado
 CUANDO dicho producto tiene un pedido “EN PROGRESO”
 ENTONCES salta un error indicando que no se puede eliminar un producto si tiene un pedido relacionado “EN PROGRESO”.
-1. Como administrador quiero que se actualice el stock de un producto para actualizar la información.
+8. Como administrador quiero que se actualice el stock de un producto para actualizar la información.
 - Positivo: DADO un administrador que quiere actualizar el stock a un producto
 CUANDO rellena el campo del stock  correctamente y pulsa el botón de confirmación
 ENTONCES avanza a la siguiente página.
 - Negativo: DADO un administrador que quiere actualizar el stock a un producto
 CUANDO no rellena correctamente o deja en blanco el campo del stock y pulsa el botón de confirmación
 ENTONCES se envía un mensaje de error al campo de stock.
-1. Como veterinario quiero modificar el estado de hospitalización de una mascota para actualizar la información.
+9. Como veterinario quiero modificar el estado de hospitalización de una mascota para actualizar la información.
 - Positivo: DADO un veterinario que quiere dar de alta a una mascota
 CUANDO actualiza el estado a ALTA y pulsa el botón de confirmación
 ENTONCES avanza a la siguiente página.
 - Negativo: ??
-1. Como usuario quiero disponer de un diagnóstico de mi mascota para conocer el estado de su salud.
+10. Como usuario quiero disponer de un diagnóstico de mi mascota para conocer el estado de su salud.
 - Positivo: DADO un usuario que quiere conocer el diagnóstico de su mascota
 CUANDO accede a la aplicación
 ENTONCES puede ver el estado del diagnóstico
 - Negativo: DADO un usuario que quiere conocer el diagnóstico de su mascota
 CUANDO accede a la aplicación no se ha actualizado la información
 ENTONCES no puede ver el estado del diagnóstico
-1. Como usuario quiero un informe diario de mi mascota para conocer su estado de salud.
+11. Como usuario quiero un informe diario de mi mascota para conocer su estado de salud.
 - Positivo: DADO un usuario que quiere conocer el estado de salud de su mascota
 CUANDO accede a la aplicación
 ENTONCES puede ver el informe diario
 - Negativo: DADO un usuario que quiere conocer el estado de salud de su mascota
 CUANDO accede a la aplicación, no se ha actualizado el informe diario
 ENTONCES no puede ver el informe diario
-1. Como administrador quiero un informe de salud de todas las mascotas hospitalizadas para gestionar mejor la hospitalización.
+12. Como administrador quiero un informe de salud de todas las mascotas hospitalizadas para gestionar mejor la hospitalización.
 - Positivo: DADO un administrador que quiere conocer el estado de salud de todas las mascotas
 CUANDO accede a la aplicación
 ENTONCES puede ver el informe diario
 - Negativo:DADO un administrador que quiere conocer el estado de salud de todas las mascotas
 CUANDO accede a la aplicación, no se han actualizado los informes
 ENTONCES no puede ver un informe de salud de todas las mascotas hospitalizadas.
-1. Como usuario quiero dejar a mi mascota en una estancia para que esté controlada.
+13. Como usuario quiero dejar a mi mascota en una estancia para que esté controlada.
 - Positivo: DADO un usuario que quiere dejar a su mascota en una estancia
 CUANDO rellena todos los campos obligatorios correctamente y pulsa el botón de confirmación
 ENTONCES se registra correctamente la estancia.
 - Negativo: DADO un usuario que quiere dejar a su mascota en una estancia
 CUANDO no rellena todos los campos obligatorios correctamente o deja alguno en blanco y pulsa el botón de confirmación
 ENTONCES se envía un mensaje de error al campo en blanco o no rellenado correctamente.
-1. Como usuario quiero saber el estado de mi mascota para estar informado.
+14. Como usuario quiero saber el estado de mi mascota para estar informado.
 - Positivo: DADO un usuario que quiere conocer el estado de su mascota
 CUANDO accede a la aplicación
 ENTONCES puede ver el estado de su mascota
 - Negativo: DADO un usuario que quiere conocer el estado de su mascota
 CUANDO accede a la aplicación no está actualizado el estado
 ENTONCES no puede ver el estado de su mascota
-1. Como administrador quiero conocer los datos del dueño que deja a cargo la mascota para tener información de contacto.
+15. Como administrador quiero conocer los datos del dueño que deja a cargo la mascota para tener información de contacto.
 - Positivo: DADO un administrador que quiere conocer los datos del dueño que deja a cargo la mascota
 CUANDO comprueba que los datos están introducidos correctamente
 ENTONCES accede a la información del contacto.
 - Negativo: DADO un administrador que quiere conocer los datos del dueño que deja a cargo la mascota
 CUANDO comprueba que hay datos erróneos o incoherentes
 ENTONCES no puede acceder a la información de contacto.
-1. Como administrador quiero saber el estado de la mascota para saber si hace falta trasplantarlo a hospitalización.
+16. Como administrador quiero saber el estado de la mascota para saber si hace falta trasplantarlo a hospitalización.
 - Positivo: DADO un administrador que quiere saber el estado de la mascota
 CUANDO comprueba que cuenta con los datos necesarios
 ENTONCES decide si trasplantar o no al animal.
 - Negativo: DADO un administrador que quiere saber el estado de la mascota
 CUANDO comprueba que no cuenta con los datos o que están incompletos
 ENTONCES no se puede decidir si se trasplanta o no al animal.
-1. Como administrador quiero poder crear descuentos para aplicarlo a un producto.
+17. Como administrador quiero poder crear descuentos para aplicarlo a un producto.
 - Positivo: DADO un administrador que quiere crear descuentos
 CUANDO rellena todos los campos correctamente
 ENTONCES se aplica el descuento al producto.
 - Negativo: DADO un administrador que quiere crear descuentos
 CUANDO rellena incorrectamente el campo de descuento a aplicar o lo quiere aplicar a un producto que no está en stock
 ENTONCES salta un mensaje de error al campo de descuento.
-1. Como administrador quiero poder modificar el porcentaje de descuento para mi beneficio.
+18. Como administrador quiero poder modificar el porcentaje de descuento para mi beneficio.
 - Positivo: DADO un administrador que quiere modificar el porcentaje de descuento 
 CUANDO rellena todos los campos obligatorios y pulsa el botón de confirmación ENTONCES se actualiza el porcentaje de descuento.
 - Negativo: DADO un administrador que quiere modificar el porcentaje de descuento
 CUANDO modifica incorrectamente el campo de porcentaje de descuento y pulsa el botón de confirmación, ENTONCES salta un mensaje de error indicando que no puede dejarlo en blanco.
-1. Como administrador quiero poder modificar las fechas de inicio o finalización para ampliar o reducir el plazo.
+19. Como administrador quiero poder modificar las fechas de inicio o finalización para ampliar o reducir el plazo.
 - Positivo: DADO un administrador que quiere modificar las fechas de inicio o finalización
 CUANDO rellena todos los campos obligatorios correctamente y pulsa el botón de confirmación ENTONCES se actualizan las fechas.
 - Negativo: DADO un administrador que quiere modificar las fechas de inicio o finalización
 CUANDO introduce fechas erróneas o deja en blanco el campo de fecha de inicio y finalización y pulsa el botón de confirmación, ENTONCES salta un mensaje de error en el campo correspondiente.
-1. Como administrador quiero conocer el número de mascotas de un cliente para poder ofrecerle descuentos.	
+20. Como administrador quiero conocer el número de mascotas de un cliente para poder ofrecerle descuentos.	
 - Positivo: DADO un administrador que quiere crear descuentos
 CUANDO un cliente tiene más de una mascota
 ENTONCES se aplica el descuento según el número de animales.
