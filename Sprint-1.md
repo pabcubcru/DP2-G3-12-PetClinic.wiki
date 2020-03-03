@@ -187,8 +187,9 @@ ENTONCES salta un mensaje de error indicando que no se pueden aplicar descuentos
 
 **PLANIFICACIÓN SIGUIENTE SPRINT**
 
-**Pareja 1**: Concepción Márquez Redondo y Pablo Cubero Cruz.
-**Pareja 2**: Pablo García Cerrejón y Alejandro Manzano Dorado.
+1. **Pareja 1**: Concepción Márquez Redondo y Pablo Cubero Cruz.
 
-- Pareja 1 se le asignan las primeras 10 historias de usuario.
-- Pareja 2 se le asignan las ultimas 10 historias de usuario.
+2. **Pareja 2**: Pablo García Cerrejón y Alejandro Manzano Dorado.
+
+- Pareja 1 se le asignan de la 1 a la 10 historia de usuario.
+- Pareja 2 se le asignan de la 11 a la 20 historia de usuario.
