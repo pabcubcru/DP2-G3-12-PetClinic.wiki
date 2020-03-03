@@ -184,3 +184,6 @@ ENTONCES se aplica el descuento según el número de animales.
 - Negativo: DADO un administrador que quiere crear descuentos
 CUANDO un cliente no tiene ninguna mascota
 ENTONCES salta un mensaje de error indicando que no se pueden aplicar descuentos.
+
+**PLANIFICACIÓN SIGUIENTE SPRINT**
+
