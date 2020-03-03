@@ -193,3 +193,9 @@ ENTONCES salta un mensaje de error indicando que no se pueden aplicar descuentos
 
 - Pareja 1 se le asignan de la 1 a la 10 historia de usuario.
 - Pareja 2 se le asignan de la 11 a la 20 historia de usuario.
+
+**INDICACIONES**
+
+- Nivel 2.
+- Cada pareja ha añadido unas cuantas entidades con sus atributos, y unas historias de usuario de dichas entidades. Cuando cada pareja tenia terminado su trabajo, se puso en común y nos quedamos con las mejores entidades y las historias de usuarios más completas, siempre teniendo en cuenta los requisitos.
+- Este Sprint ha sido cómodo y relativamente rápido, ya que no tenía mucha complejidad. El esfuerzo de cada pareja ha sido poco, debido a lo dicho antes.
