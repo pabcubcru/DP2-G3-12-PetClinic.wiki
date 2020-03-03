@@ -57,21 +57,21 @@ Estas funcionalidades son; hospitalización, en la que como veterinario podrás 
 CUANDO rellena todos los campos obligatorios y pulsa el botón de confirmación ENTONCES avanza a la siguiente página.
 - Negativo: DADO un administrador que quiere hacer un pedido
  CUANDO deja en blanco el campo de número de productos y pulsa el botón de confirmación, ENTONCES salta un mensaje de error indicando que no puede dejarlo en blanco.
-2. Como administrador quiero poder modificar el estado para actualizar la información.
+2. Como administrador quiero poder modificar el estado de un pedido para actualizar la información.
 - Positivo: DADO un administrador que quiere modificar el estado de un pedido
 CUANDO rellena el campo correctamente 
 ENTONCES queda actualizado el estado del pedido.
 - Negativo: DADO un administrador que quiere modificar el estado de un pedido
 CUANDO rellena incorrectamente este campo
 ENTONCES salta un error de este campo.
-3. Como administrador quiero añadir productos que estén en stock a la tienda para ponerlo en venta.
+3. Como administrador quiero añadir un producto a la tienda para ponerlo en venta.
 - Positivo: DADO un administrador que quiere añadir un producto 
 CUANDO rellena todos los campos obligatorios y pulsa el botón de confirmación
 ENTONCES avanza a la siguiente página.
 - Negativo: DADO un administrador que quiere añadir un producto 
 CUANDO rellena no rellena uno de los campos obligatorios y pulsa el botón de confirmación
 ENTONCES se envía un mensaje de error al campo no rellenado.
-4. Como administrador quiero poder aplicar descuentos a los productos para el beneficio del cliente.
+4. Como administrador quiero poder aplicar descuentos a un producto para el beneficio del cliente.
 - Positivo: DADO un administrador que quiere aplicar un descuento a un producto
 CUANDO rellena todos los campos obligatorios correctamente y pulsa el botón de confirmación
 ENTONCES avanza a la siguiente página.
@@ -187,3 +187,8 @@ ENTONCES salta un mensaje de error indicando que no se pueden aplicar descuentos
 
 **PLANIFICACIÓN SIGUIENTE SPRINT**
 
+**Pareja 1**: Concepción Márquez Redondo y Pablo Cubero Cruz.
+**Pareja 2**: Pablo García Cerrejón y Alejandro Manzano Dorado.
+
+- Pareja 1 se le asignan las primeras 10 historias de usuario.
+- Pareja 2 se le asignan las ultimas 10 historias de usuario.
