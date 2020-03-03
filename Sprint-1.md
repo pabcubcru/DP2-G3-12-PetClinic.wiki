@@ -193,6 +193,7 @@ ENTONCES salta un mensaje de error indicando que no se pueden aplicar descuentos
 
 - Pareja 1 se le asignan de la 1 a la 10 historia de usuario.
 - Pareja 2 se le asignan de la 11 a la 20 historia de usuario.
+- Conforme la pareja 1 implemente alguna historia, la pareja 2 le implementa las pruebas necesarias. Y viceversa. 
 
 **INDICACIONES**
 
