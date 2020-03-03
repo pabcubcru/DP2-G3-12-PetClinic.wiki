@@ -185,7 +185,7 @@ ENTONCES se aplica el descuento según el número de animales.
 CUANDO un cliente no tiene ninguna mascota
 ENTONCES salta un mensaje de error indicando que no se pueden aplicar descuentos.
 
-**PLANIFICACIÓN SIGUIENTE SPRINT**
+**PLANIFICACIÓN SIGUIENTES SPRINTS**
 
 1. **Pareja 1**: Concepción Márquez Redondo y Pablo Cubero Cruz.
 
