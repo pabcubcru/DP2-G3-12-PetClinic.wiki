@@ -110,7 +110,9 @@ ENTONCES se envía un mensaje de error al campo de stock.
 - Positivo: DADO un veterinario que quiere dar de alta a una mascota
 CUANDO actualiza el estado a ALTA y pulsa el botón de confirmación
 ENTONCES avanza a la siguiente página.
-- Negativo: ??
+- Negativo: DADO un veterinario que quiere dar de alta a una mascota
+CUANDO actualiza el estado a ALTA y no guarda los cambios
+ENTONCES no se actualiza la información.
 10. Como usuario quiero disponer de un diagnóstico de mi mascota para conocer el estado de su salud.
 - Positivo: DADO un usuario que quiere conocer el diagnóstico de su mascota
 CUANDO accede a la aplicación
