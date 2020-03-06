@@ -58,7 +58,7 @@ CUANDO rellena los campos de proveedor y número de productos, selecciona el pro
 ENTONCES le tiene que aparecer la página de vista del pedido.
 - Negativo: DADO un administrador que quiere hacer un pedido con id = 1 
 CUANDO rellena los campos de proveedor, pero deja en blanco el número de productos, selecciona el producto y la tienda y pulsa el botón de confirmación 
-ENTONCES salta un mensaje de error indicando que no puede dejarlo en blanco el número de productos.
+ENTONCES salta un mensaje de error indicando que no puede dejar en blanco el número de productos.
 2. Como administrador quiero poder modificar el estado de un pedido para actualizar la información.
 - Positivo: DADO un administrador que quiere modificar el estado de un pedido
 CUANDO rellena el campo correctamente 
