@@ -52,11 +52,13 @@ Estas funcionalidades son; hospitalización, en la que como veterinario podrás 
 
 **HISTORIAS DE USUARIO**
 
-1. Como administrador quiero poder hacer un pedido a un proveedor para reponer productos.
-- Positivo: DADO un administrador que quiere hacer un pedido 
-CUANDO rellena todos los campos obligatorios y pulsa el botón de confirmación ENTONCES avanza a la siguiente página.
-- Negativo: DADO un administrador que quiere hacer un pedido
- CUANDO deja en blanco el campo de número de productos y pulsa el botón de confirmación, ENTONCES salta un mensaje de error indicando que no puede dejarlo en blanco.
+1. Como administrador quiero poder hacer un pedido a un proveedor.
+- Positivo: DADO un administrador que quiere hacer un pedido con id = 1 
+CUANDO rellena los campos de proveedor y número de productos, selecciona el producto y la tienda y pulsa el botón de confirmación 
+ENTONCES le tiene que aparecer la página de vista del pedido.
+- Negativo: DADO un administrador que quiere hacer un pedido con id = 1 
+CUANDO rellena los campos de proveedor, pero deja en blanco el número de productos, selecciona el producto y la tienda y pulsa el botón de confirmación 
+ENTONCES salta un mensaje de error indicando que no puede dejarlo en blanco el número de productos.
 2. Como administrador quiero poder modificar el estado de un pedido para actualizar la información.
 - Positivo: DADO un administrador que quiere modificar el estado de un pedido
 CUANDO rellena el campo correctamente 
