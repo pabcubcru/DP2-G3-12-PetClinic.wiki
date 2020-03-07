@@ -66,13 +66,13 @@ ENTONCES se le muestra los detalles del pedido con id = 1 con el estado a RECEIV
 - Negativo: DADO un administrador que quiere modificar el estado del pedido con id = 1,
 CUANDO el estado del pedido ya está en RECEIVED y realiza la llamada para cambiarlo
 ENTONCES se redirige a la vista de error.
-3. Como administrador quiero añadir un producto a la tienda para ponerlo en venta.
-- Positivo: DADO un administrador que quiere añadir un producto 
-CUANDO rellena todos los campos obligatorios y pulsa el botón de confirmación
-ENTONCES avanza a la siguiente página.
-- Negativo: DADO un administrador que quiere añadir un producto 
-CUANDO rellena no rellena uno de los campos obligatorios y pulsa el botón de confirmación
-ENTONCES se envía un mensaje de error al campo no rellenado.
+3. Como administrador quiero añadir un producto nuevo a la tienda.
+- Positivo: DADO un administrador que quiere añadir un producto nuevo
+CUANDO rellena los campos de nombre, precio y stock correctamente, y pulsa el botón de confirmación
+ENTONCES se le muestra la vista de detalles del producto.
+- Negativo: DADO un administrador que quiere añadir un producto nuevo
+CUANDO rellena los campos de nombre y precio correctamente pero deja el campo stock vacío y pulsa el botón de confirmación
+ENTONCES se le muestra la vista del formulario de ese producto con un error en el campo stock diciendo que no lo puede dejar vacío.
 4. Como administrador quiero poder aplicar descuentos a un producto para el beneficio del cliente.
 - Positivo: DADO un administrador que quiere aplicar un descuento a un producto
 CUANDO rellena todos los campos obligatorios correctamente y pulsa el botón de confirmación
