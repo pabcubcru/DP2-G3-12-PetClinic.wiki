@@ -74,7 +74,7 @@ ENTONCES se le muestra la vista de detalles del producto.
 - Negativo: DADO un administrador que quiere añadir un producto nuevo
 CUANDO rellena los campos de nombre y precio correctamente pero deja el campo stock vacío y pulsa el botón de confirmación
 ENTONCES se le muestra la vista del formulario de ese producto con un error en el campo stock diciendo que no lo puede dejar vacío.
-4. Como administrador quiero poder aplicar descuentos a un producto.
+4. Como administrador quiero poder aplicar un descuento a un producto.
 - Positivo: DADO un administrador que quiere aplicar un descuento a un producto con id=1,
 CUANDO entra en la vista del producto, pulsa el botón de crear descuento, rellena correctamente los campos de porcentaje, nombre, fecha inicio y fecha fin, y pulsa el botón de confirmación
 ENTONCES se le muestra la vista del producto con id=1 con el descuento creado.
