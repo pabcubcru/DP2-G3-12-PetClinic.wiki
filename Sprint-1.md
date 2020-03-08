@@ -77,7 +77,7 @@ ENTONCES se le muestra la vista del formulario de ese producto con un error en e
 4. Como administrador quiero poder aplicar un descuento a un producto.
 - Positivo: DADO un administrador que quiere aplicar un descuento a un producto con id=1,
 CUANDO entra en la vista del producto, pulsa el botón de crear descuento, rellena correctamente los campos de porcentaje, nombre, fecha inicio y fecha fin, y pulsa el botón de confirmación
-ENTONCES se le muestra la vista del producto con id=1 con el descuento creado.
+ENTONCES se le muestra la vista del producto con id=1 con el descuento creado y el precio con el descuento aplicado.
 - Negativo: DADO un administrador que quiere aplicar un descuento a un producto con id=1,
 CUANDO entra en la vista del producto, pulsa el botón de crear descuento, rellena correctamente los campos de porcentaje, nombre y fecha inicio pero deja en blanco fecha fin, y pulsa el botón de confirmación
 ENTONCES se le muestra la vista de creación del descuento con el error de que no puede dejar en blanco el campo de fecha fin.
