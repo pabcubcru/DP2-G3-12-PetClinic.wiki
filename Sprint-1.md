@@ -22,6 +22,7 @@ Estas funcionalidades son; hospitalización, en la que como veterinario podrás 
 	- Nombre
 	- Precio
 	- Descuento*
+	- Tienda*
 	- Stock
 
 4. DESCUENTO
