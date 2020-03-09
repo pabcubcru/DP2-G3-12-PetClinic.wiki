@@ -95,10 +95,10 @@ ENTONCES avanza a la siguiente página.
 - Negativo: DADO un administrador que quiere modificar el precio  a un producto
 CUANDO no rellena correctamente o deja en blanco el campo del precio y pulsa el botón de confirmación
 ENTONCES se envía un mensaje de error al campo del precio.
-7. Como administrador quiero poder borrar un producto para que deje de estar a la venta.
-- Positivo: DADO un administrador que quiere borrar un producto del mercado
-CUANDO dicho producto no tiene ningún pedido “EN PROGRESO”
-ENTONCES ese producto queda eliminado del mercado.
+7. Como administrador quiero poder borrar un producto.
+- Positivo: DADO un administrador que quiere borrar un producto con id=1
+CUANDO el producto con id=1 no tiene ningún pedido “EN PROGRESO” y pulsa el botón de "Eliminar producto" desde la vista de detalles
+ENTONCES se le muestra la vista 
 - Negativo: DADO un administrador que quiere borrar un producto del mercado
 CUANDO dicho producto tiene un pedido “EN PROGRESO”
 ENTONCES salta un error indicando que no se puede eliminar un producto si tiene un pedido relacionado “EN PROGRESO”.
