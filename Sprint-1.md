@@ -88,13 +88,12 @@ ENTONCES avanza a la siguiente página.
 - Negativo:  DADO un administrador que quiere añadir un producto nuevo a la venta
 CUANDO no rellena todos los campos correctamente y pulsa el botón de confirmación
 ENTONCES salta un error en el campo o los campos rellenados incorrectamente.
-6. Como administrador quiero poder modificar el precio de un producto para mi beneficio.
-- Positivo: DADO un administrador que quiere modificar el precio  a un producto
-CUANDO rellena el campo del precio correctamente y pulsa el botón de confirmación
-ENTONCES avanza a la siguiente página.
-- Negativo: DADO un administrador que quiere modificar el precio  a un producto
-CUANDO no rellena correctamente o deja en blanco el campo del precio y pulsa el botón de confirmación
-ENTONCES se envía un mensaje de error al campo del precio.
+6. Como administrador quiero poder modificar el precio de un producto.
+- Positivo: DADO un administrador que quiere modificar el precio de un producto con id=1
+CUANDO entra en la vista del producto pulsa el botón editar precio, rellena correctamente el campo precio y pulsa el botón de confirmación.
+- Negativo: DADO un administrador que quiere modificar el precio de un producto con id=1
+CUANDO entra en la vista del producto pulsa el botón editar precio, pero no rellena el campo precio y pulsa el botón de confirmación.
+ENTONCES se le muestra la vista de modificación del precio con el error de que no puede dejar en blanco el campo de precio.
 7. Como administrador quiero poder borrar un producto.
 - Positivo: DADO un administrador que quiere borrar un producto con id=1
 CUANDO el producto con id=1 no tiene ningún pedido “EN PROGRESO” y pulsa el botón de "Eliminar producto" desde la vista de detalles ENTONCES se le muestra la vista detalles de la tienda sin el producto eliminado.
