@@ -97,11 +97,9 @@ CUANDO no rellena correctamente o deja en blanco el campo del precio y pulsa el 
 ENTONCES se envía un mensaje de error al campo del precio.
 7. Como administrador quiero poder borrar un producto.
 - Positivo: DADO un administrador que quiere borrar un producto con id=1
-CUANDO el producto con id=1 no tiene ningún pedido “EN PROGRESO” y pulsa el botón de "Eliminar producto" desde la vista de detalles
-ENTONCES se le muestra la vista 
-- Negativo: DADO un administrador que quiere borrar un producto del mercado
-CUANDO dicho producto tiene un pedido “EN PROGRESO”
-ENTONCES salta un error indicando que no se puede eliminar un producto si tiene un pedido relacionado “EN PROGRESO”.
+CUANDO el producto con id=1 no tiene ningún pedido “EN PROGRESO” y pulsa el botón de "Eliminar producto" desde la vista de detalles ENTONCES se le muestra la vista detalles de la tienda sin el producto eliminado.
+- Negativo: DADO un administrador que quiere borrar un producto con id=1
+CUANDO el producto con id=1 tiene al menos un pedido “EN PROGRESO” y pulsa el botón de "Eliminar producto" desde la vista de detalles ENTONCES se le redirige a la vista de error.
 8. Como administrador quiero que se actualice el stock de un producto para actualizar la información.
 - Positivo: DADO un administrador que quiere actualizar el stock a un producto
 CUANDO rellena el campo del stock  correctamente y pulsa el botón de confirmación
