@@ -155,13 +155,13 @@ ENTONCES accede a la información del contacto.
 - Negativo: DADO un administrador que quiere conocer los datos del dueño que deja a cargo la mascota
 CUANDO comprueba que hay datos erróneos o incoherentes
 ENTONCES no puede acceder a la información de contacto.
-16. Como administrador quiero saber el estado de la mascota para saber si hace falta trasplantarlo a hospitalización.
-- Positivo: DADO un administrador que quiere saber el estado de la mascota
-CUANDO comprueba que cuenta con los datos necesarios
-ENTONCES decide si trasplantar o no al animal.
-- Negativo: DADO un administrador que quiere saber el estado de la mascota
-CUANDO comprueba que no cuenta con los datos o que están incompletos
-ENTONCES no se puede decidir si se trasplanta o no al animal.
+16. Como administrador quiero cambiar el estado de la mascota.
+- Positivo: DADO un administrador con id= 1 que quiere cambiar el estado de la mascota con id = 1
+CUANDO pulsa el botón de actualizar mascota y lo modifica  
+ENTONCES se le redirige a la vista de la mascota con id=1.
+- Negativo: DADO un administrador con id=1 que quiere cambiar el estado de la mascota con id=1
+CUANDO modifica el estado de la mascota pero sigue en estado de hospitalización
+ENTONCES salta un error que no se puede cambiar el estado de la mascota hasta que no se actualice el estado de hospitalización.
 17. Como administrador quiero poder crear descuentos para aplicarlo a un producto.
 - Positivo: DADO un administrador que quiere crear descuentos
 CUANDO rellena todos los campos correctamente
