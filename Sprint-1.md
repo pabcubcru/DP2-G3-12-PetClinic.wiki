@@ -134,13 +134,13 @@ ENTONCES puede ver el informe diario
 - Negativo:DADO un administrador que quiere conocer el estado de salud de todas las mascotas
 CUANDO accede a la aplicación, no se han actualizado los informes
 ENTONCES no puede ver un informe de salud de todas las mascotas hospitalizadas.
-13. Como usuario quiero dejar a mi mascota en una estancia para que esté controlada.
-- Positivo: DADO un usuario que quiere dejar a su mascota en una estancia
-CUANDO rellena todos los campos obligatorios correctamente y pulsa el botón de confirmación
-ENTONCES se registra correctamente la estancia.
-- Negativo: DADO un usuario que quiere dejar a su mascota en una estancia
-CUANDO no rellena todos los campos obligatorios correctamente o deja alguno en blanco y pulsa el botón de confirmación
-ENTONCES se envía un mensaje de error al campo en blanco o no rellenado correctamente.
+13. Como administrador quiero registrar a una mascota en una estancia.
+- Positivo: DADO un administrador que quiere registrar a una mascota en una estancia
+CUANDO rellena los campos de fecha inicial, fecha final, cuidados especiales y precio y pulsa el botón de confirmación
+ENTONCES se registra correctamente la estancia y queda reflejada en el historial de la mascota.
+- Negativo: DADO un administrador que quiere registrar a su mascota en una estancia con 
+CUANDO rellena todos los campos pero la fecha de inicio es posterior a la fecha final y pulsa el botón de confirmación
+ENTONCES le salta un error que la fecha de inicio no puede ser posterior a la fecha final.
 14. Como usuario quiero saber el estado de mi mascota para estar informado.
 - Positivo: DADO un usuario que quiere conocer el estado de su mascota
 CUANDO accede a la aplicación
