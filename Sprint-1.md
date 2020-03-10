@@ -99,11 +99,11 @@ ENTONCES se le muestra la vista de modificación del precio con el error de que 
 CUANDO el producto con id=1 no tiene ningún pedido “EN PROGRESO” y pulsa el botón de "Eliminar producto" desde la vista de detalles ENTONCES se le muestra la vista detalles de la tienda sin el producto eliminado.
 - Negativo: DADO un administrador que quiere borrar un producto con id=1
 CUANDO el producto con id=1 tiene al menos un pedido “EN PROGRESO” y pulsa el botón de "Eliminar producto" desde la vista de detalles ENTONCES se le redirige a la vista de error.
-8. Como administrador quiero que se actualice el stock de un producto para actualizar la información.
-- Positivo: DADO un administrador que quiere actualizar el stock a un producto
+8. Como administrador quiero que se actualice el stock de un producto.
+- Positivo: DADO un administrador que quiere actualizar el stock a un producto con id=1
 CUANDO rellena el campo del stock  correctamente y pulsa el botón de confirmación
 ENTONCES avanza a la siguiente página.
-- Negativo: DADO un administrador que quiere actualizar el stock a un producto
+- Negativo: DADO un administrador que quiere actualizar el stock a un producto con id=1.
 CUANDO no rellena correctamente o deja en blanco el campo del stock y pulsa el botón de confirmación
 ENTONCES se envía un mensaje de error al campo de stock.
 9. Como veterinario quiero modificar el estado de hospitalización de una mascota para actualizar la información.
@@ -170,9 +170,9 @@ ENTONCES se aplica el descuento al producto.
 CUANDO rellena incorrectamente el campo de descuento a aplicar o lo quiere aplicar a un producto que no está en stock
 ENTONCES salta un mensaje de error al campo de descuento.
 18. Como administrador quiero poder modificar el porcentaje de descuento para mi beneficio.
-- Positivo: DADO un administrador que quiere modificar el porcentaje de descuento 
+- Positivo: DADO un administrador que quiere modificar el porcentaje de descuento de un producto con id=1
 CUANDO rellena todos los campos obligatorios y pulsa el botón de confirmación ENTONCES se actualiza el porcentaje de descuento.
-- Negativo: DADO un administrador que quiere modificar el porcentaje de descuento
+- Negativo: DADO un administrador que quiere modificar el porcentaje de descuento de un proucto con id=1
 CUANDO modifica incorrectamente el campo de porcentaje de descuento y pulsa el botón de confirmación, ENTONCES salta un mensaje de error indicando que no puede dejarlo en blanco.
 19. Como administrador quiero poder modificar las fechas de inicio o finalización para ampliar o reducir el plazo.
 - Positivo: DADO un administrador que quiere modificar las fechas de inicio o finalización
