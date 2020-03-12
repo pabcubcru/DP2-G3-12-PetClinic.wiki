@@ -53,7 +53,7 @@ Estas funcionalidades son; hospitalización, en la que como veterinario podrás 
 
 **HISTORIAS DE USUARIO**
 
-1. Como administrador quiero poder hacer un pedido a un proveedor.
+1. Como administrador quiero poder hacer un pedido.
 - Positivo: DADO un administrador que quiere hacer un pedido con id = 1 
 CUANDO rellena los campos de proveedor y número de productos, selecciona el producto y la tienda y pulsa el botón de confirmación 
 ENTONCES le tiene que aparecer la página de vista del pedido.
