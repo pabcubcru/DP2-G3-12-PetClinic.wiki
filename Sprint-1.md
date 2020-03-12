@@ -104,10 +104,10 @@ CUANDO el producto con id=1 tiene al menos un pedido “EN PROGRESO” y pulsa e
 CUANDO pulsa el botón de modificar tienda en la vista de detalle y rellena el campo nombre correctamente ENTONCES se le muestra la vista detalles de la tienda con id=1.
 - Negativo: DADO un administrador que quiere modificar una tienda con id=1
 CUANDO pulsa el botón de modificar tienda en la vista de detalle y deja en blanco el campo nombre ENTONCES se le muestra la vista de modificación de la tienda mostrando el error de que no puede dejar en blanco el campo nombre.
-9. Como administrador quiero cambiar el estado del pedido con id=1 a CANCELADO.
-- Positivo: DADO un administrador que quiere cambiar el estado del pedido con id=1 a CANCELADO
+9. Como administrador quiero cambiar el estado de un pedido a CANCELADO.
+- Positivo: DADO un administrador que quiere cambiar el estado de un pedido con id=1 a CANCELADO
 CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido" y dicho pedido se hizo hace menos de 2 días ENTONCES se le muestra la vista detalles de la tienda sin el pedido eliminado.
-- Negativo: DADO un administrador que quiere cambiar el estado del pedido con id=1 a CANCELADO
+- Negativo: DADO un administrador que quiere cambiar el estado de un pedido con id=1 a CANCELADO
 CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido" y dicho pedido se hizo hace más de 2 días ENTONCES se le redirige a la vista de error.
 10. Como administrador quiero borrar un pedido.
 - Positivo: DADO un administrador que quiere borrar un pedido con id=1
