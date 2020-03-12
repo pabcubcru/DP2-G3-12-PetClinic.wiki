@@ -99,13 +99,9 @@ ENTONCES se le muestra la vista de modificación del producto con el error de qu
 CUANDO el producto con id=1 no tiene ningún pedido “EN PROGRESO” y pulsa el botón de "Eliminar producto" desde la vista de detalles ENTONCES se le muestra la vista detalles de la tienda sin el producto eliminado.
 - Negativo: DADO un administrador que quiere borrar un producto con id=1
 CUANDO el producto con id=1 tiene al menos un pedido “EN PROGRESO” y pulsa el botón de "Eliminar producto" desde la vista de detalles ENTONCES se le redirige a la vista de error.
-8. Como administrador quiero que se actualice el stock de un producto.
-- Positivo: DADO un administrador que quiere actualizar el stock a un producto con id=1
-CUANDO rellena el campo del stock  correctamente y pulsa el botón de confirmación
-ENTONCES avanza a la siguiente página.
-- Negativo: DADO un administrador que quiere actualizar el stock a un producto con id=1.
-CUANDO no rellena correctamente o deja en blanco el campo del stock y pulsa el botón de confirmación
-ENTONCES se envía un mensaje de error al campo de stock.
+
+8. 
+
 9. Como veterinario quiero modificar el estado de hospitalización de una mascota para actualizar la información.
 - Positivo: DADO un veterinario que quiere dar de alta a una mascota
 CUANDO actualiza el estado a ALTA y pulsa el botón de confirmación
@@ -162,23 +158,12 @@ ENTONCES se le redirige a la vista de la mascota con id=1.
 - Negativo: DADO un administrador con id=1 que quiere cambiar el estado de la mascota con id=1
 CUANDO modifica el estado de la mascota pero sigue en estado de hospitalización
 ENTONCES salta un error que no se puede cambiar el estado de la mascota hasta que no se actualice el estado de hospitalización.
-17. Como administrador quiero poder crear descuentos para aplicarlo a un producto.
-- Positivo: DADO un administrador que quiere crear descuentos
-CUANDO rellena todos los campos correctamente
-ENTONCES se aplica el descuento al producto.
-- Negativo: DADO un administrador que quiere crear descuentos
-CUANDO rellena incorrectamente el campo de descuento a aplicar o lo quiere aplicar a un producto que no está en stock
-ENTONCES salta un mensaje de error al campo de descuento.
-18. Como administrador quiero poder modificar el porcentaje de descuento para mi beneficio.
-- Positivo: DADO un administrador que quiere modificar el porcentaje de descuento de un producto con id=1
-CUANDO rellena todos los campos obligatorios y pulsa el botón de confirmación ENTONCES se actualiza el porcentaje de descuento.
-- Negativo: DADO un administrador que quiere modificar el porcentaje de descuento de un proucto con id=1
-CUANDO modifica incorrectamente el campo de porcentaje de descuento y pulsa el botón de confirmación, ENTONCES salta un mensaje de error indicando que no puede dejarlo en blanco.
-19. Como administrador quiero poder modificar las fechas de inicio o finalización para ampliar o reducir el plazo.
-- Positivo: DADO un administrador que quiere modificar las fechas de inicio o finalización
-CUANDO rellena todos los campos obligatorios correctamente y pulsa el botón de confirmación ENTONCES se actualizan las fechas.
-- Negativo: DADO un administrador que quiere modificar las fechas de inicio o finalización
-CUANDO introduce fechas erróneas o deja en blanco el campo de fecha de inicio y finalización y pulsa el botón de confirmación, ENTONCES salta un mensaje de error en el campo correspondiente.
+17. 
+
+18.
+
+19.
+
 20. Como administrador quiero conocer el número de mascotas de un cliente para poder ofrecerle descuentos.	
 - Positivo: DADO un administrador que quiere crear descuentos
 CUANDO un cliente tiene más de una mascota
