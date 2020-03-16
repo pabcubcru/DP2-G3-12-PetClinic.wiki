@@ -109,53 +109,49 @@ CUANDO pulsa el botón de modificar tienda en la vista de detalle y deja en blan
 CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido" y dicho pedido se hizo hace menos de 2 días ENTONCES se le muestra la vista detalles de la tienda sin el pedido eliminado.
 - Negativo: DADO un administrador que quiere cambiar el estado de un pedido con id=1 a CANCELADO
 CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido" y dicho pedido se hizo hace más de 2 días ENTONCES se le redirige a la vista de error.
+
 10. Como administrador quiero borrar un pedido.
 - Positivo: DADO un administrador que quiere borrar un pedido con id=1
 CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido" y dicho pedido tiene el estado CANCELADO d ENTONCES se le muestra la vista detalles de la tienda sin el pedido eliminado.
 - Negativo: DADO un administrador que quiere borrar un pedido con id=1
 CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido" y dicho pedido no tiene el estado CANCELADO ENTONCES se le redirige a la vista de error.
-11. Como usuario quiero disponer de un diagnóstico de mi mascota para conocer el estado de su salud.
-- Positivo: DADO un usuario que quiere conocer el diagnóstico de su mascota
-CUANDO accede a la aplicación
-ENTONCES puede ver el estado del diagnóstico
-- Negativo: DADO un usuario que quiere conocer el diagnóstico de su mascota
-CUANDO accede a la aplicación no se ha actualizado la información
-ENTONCES no puede ver el estado del diagnóstico
-12. Como usuario quiero un informe diario de mi mascota para conocer su estado de salud.
-- Positivo: DADO un usuario que quiere conocer el estado de salud de su mascota
-CUANDO accede a la aplicación
-ENTONCES puede ver el informe diario
-- Negativo: DADO un usuario que quiere conocer el estado de salud de su mascota
-CUANDO accede a la aplicación, no se ha actualizado el informe diario
-ENTONCES no puede ver el informe diario
-13. Como administrador quiero un informe de salud de todas las mascotas hospitalizadas para gestionar mejor la hospitalización.
+
+11. Como administrador quiero registrar a una mascota en una hospitalización.
+- Positivo: DADO un administrador con id=1 que quiere registrar a una mascota en una hospitalización
+CUANDO rellena los campos de fecha inicial, fecha final, estado hospitalización, diagnóstico, tratamiento y precio total y pulsa el botón de confirmación
+ENTONCES se registra correctamente la hospitalización y queda reflejada en el historial de la mascota.
+- Negativo: DADO un administrador que quiere registrar a su mascota en una estancia con 
+CUANDO rellena todos los campos pero la fecha de inicio es posterior a la fecha final y pulsa el botón de confirmación
+ENTONCES le salta un error que la fecha de inicio no puede ser posterior a la fecha final.
+
+12. 
+
+13. Como administrador quiero un diagnóstico de todas las mascotas hospitalizadas.
 - Positivo: DADO un administrador que quiere conocer el estado de salud de todas las mascotas
 CUANDO accede a la aplicación
 ENTONCES puede ver el informe diario
 - Negativo:DADO un administrador que quiere conocer el estado de salud de todas las mascotas
 CUANDO accede a la aplicación, no se han actualizado los informes
 ENTONCES no puede ver un informe de salud de todas las mascotas hospitalizadas.
+
 14. Como administrador quiero registrar a una mascota en una estancia.
 - Positivo: DADO un administrador que quiere registrar a una mascota en una estancia
 CUANDO rellena los campos de fecha inicial, fecha final, cuidados especiales y precio y pulsa el botón de confirmación
 ENTONCES se registra correctamente la estancia y queda reflejada en el historial de la mascota.
-- Negativo: DADO un administrador que quiere registrar a su mascota en una estancia con 
+- Negativo: DADO un administrador que quiere registrar a su mascota en una estancia
 CUANDO rellena todos los campos pero la fecha de inicio es posterior a la fecha final y pulsa el botón de confirmación
 ENTONCES le salta un error que la fecha de inicio no puede ser posterior a la fecha final.
-15. Como usuario quiero saber el estado de mi mascota para estar informado.
-- Positivo: DADO un usuario que quiere conocer el estado de su mascota
-CUANDO accede a la aplicación
-ENTONCES puede ver el estado de su mascota
-- Negativo: DADO un usuario que quiere conocer el estado de su mascota
-CUANDO accede a la aplicación no está actualizado el estado
-ENTONCES no puede ver el estado de su mascota
-16. Como administrador quiero conocer los datos del dueño que deja a cargo la mascota para tener información de contacto.
-- Positivo: DADO un administrador que quiere conocer los datos del dueño que deja a cargo la mascota
-CUANDO comprueba que los datos están introducidos correctamente
-ENTONCES accede a la información del contacto.
-- Negativo: DADO un administrador que quiere conocer los datos del dueño que deja a cargo la mascota
-CUANDO comprueba que hay datos erróneos o incoherentes
-ENTONCES no puede acceder a la información de contacto.
+
+15. Como administrador quiero editar una estancia.
+- Positivo: DADO un administrador que quiere editar una estancia
+CUANDO rellena los campos de fecha inicial, fecha final, cuidados especiales y precio y pulsa el botón de confirmación
+ENTONCES se registra correctamente la estancia y queda reflejada en el historial de la mascota.
+- Negativo: DADO un administrador que quiere editar una estancia 
+CUANDO rellena todos los campos pero la fecha de inicio es posterior a la fecha final y pulsa el botón de confirmación
+ENTONCES le salta un error que la fecha de inicio no puede ser posterior a la fecha final.
+
+16. 
+
 17. Como administrador quiero cambiar el estado de la mascota.
 - Positivo: DADO un administrador con id= 1 que quiere cambiar el estado de la mascota con id = 1
 CUANDO pulsa el botón de actualizar mascota y lo modifica  
@@ -163,12 +159,13 @@ ENTONCES se le redirige a la vista de la mascota con id=1.
 - Negativo: DADO un administrador con id=1 que quiere cambiar el estado de la mascota con id=1
 CUANDO modifica el estado de la mascota pero sigue en estado de hospitalización
 ENTONCES salta un error que no se puede cambiar el estado de la mascota hasta que no se actualice el estado de hospitalización. 
-18. Como veterinario quiero modificar el estado de hospitalización de una mascota para actualizar la información.
-- Positivo: DADO un veterinario que quiere dar de alta a una mascota
-CUANDO actualiza el estado a ALTA y pulsa el botón de confirmación
+
+18. Como administrador quiero modificar el informe de hospitalización de una mascota.
+- Positivo: DADO un administrador con id=1 que quiere modificar los datos de hospitalización de una mascota
+CUANDO actualiza el informe y pulsa el botón de confirmación
 ENTONCES avanza a la siguiente página.
-- Negativo: DADO un veterinario que quiere dar de alta a una mascota
-CUANDO actualiza el estado a ALTA y no guarda los cambios
+- Negativo:  DADO un administrador con id=1 que quiere modificar los datos de hospitalización de una mascota
+CUANDO actualiza el informe y no introduce los datos correctamente
 ENTONCES no se actualiza la información.
 
 19.
