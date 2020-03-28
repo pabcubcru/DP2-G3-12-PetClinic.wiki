@@ -133,31 +133,29 @@ CUANDO accede a la aplicación, no se han actualizado los informes
 ENTONCES no puede ver un informe de salud de todas las mascotas hospitalizadas.
 
 14. Como administrador quiero registrar a una mascota en una estancia. ✔
-- Positivo: DADO un administrador que quiere registrar a una mascota en una estancia
-CUANDO rellena los campos de fecha inicial, fecha final, cuidados especiales y precio y pulsa el botón de confirmación
-ENTONCES se registra correctamente la estancia y queda reflejada en el historial de la mascota.
-- Negativo: DADO un administrador que quiere registrar a su mascota en una estancia
-CUANDO rellena todos los campos pero la fecha de inicio es posterior a la fecha final y pulsa el botón de confirmación
-ENTONCES le salta un error que la fecha de inicio no puede ser posterior a la fecha final.
-
+- Positivo: DADO un administrador que quiere registrar a una mascota con id=1 en una estancia
+CUANDO pulsa el botón de añadir estancia, rellena los campos de fecha inicial, fecha final, cuidados especiales y precio y pulsa el botón de confirmación
+ENTONCES se registra correctamente la estancia y se redirige a la vista de detalles del dueño de la mascota con id=1, dónde se muestra la estancia.
+- Negativo: DADO un administrador que quiere registrar a una mascota con id=1 en una estancia
+CUANDO pulsa el botón de añadir estancia, rellena los campos de fecha inicial, cuidados especiales y precio pero no fecha final y pulsa el botón de confirmación
+ENTONCES le salta un error que la fecha final no puede ser nula.
 15. Como administrador quiero editar una estancia. ✔
-- Positivo: DADO un administrador que quiere editar una estancia
-CUANDO rellena los campos de fecha inicial, fecha final, cuidados especiales y precio y pulsa el botón de confirmación
-ENTONCES se registra correctamente la estancia y queda reflejada en el historial de la mascota.
-- Negativo: DADO un administrador que quiere editar una estancia 
-CUANDO rellena todos los campos pero la fecha de inicio es posterior a la fecha final y pulsa el botón de confirmación
-ENTONCES le salta un error que la fecha de inicio no puede ser posterior a la fecha final.
+- Positivo: DADO un administrador que quiere editar una estancia con id=1
+CUANDO pulsa el botón de actualizar estancia, modifica el campo deseado sin dejar ninguno en blanco y correctamente las fechas y pulsa el botón de confirmación
+ENTONCES se actualiza correctamente la estancia con id=1 y se redirige a la vista de detalles del dueño de la mascota con id=1, dónde se muestra la estancia actualizada.
+- Negativo: DADO un administrador que quiere editar una estancia con id=1
+CUANDO pulsa el botón de actualizar estancia, modifica el campo deseado sin dejar ninguno en blanco pero la fecha final es anterior a la fecha inicio y pulsa el botón de confirmación
+ENTONCES le salta un error que la fecha final no puede ser anterior a la fecha inicio.
 
 16. 
 
-17. Como administrador quiero cambiar el estado de la mascota. ✔
+17. Como administrador quiero cambiar el estado de la mascota.
 - Positivo: DADO un administrador con id= 1 que quiere cambiar el estado de la mascota con id = 1
-CUANDO pulsa el botón de actualizar mascota y lo modifica  
-ENTONCES se le redirige a la vista de la mascota con id=1.
+CUANDO pulsa el botón de actualizar mascota y selecciona el estado deseado  
+ENTONCES se le redirige a la vista de la mascota con id=1 con el estado modificado.
 - Negativo: DADO un administrador con id=1 que quiere cambiar el estado de la mascota con id=1
 CUANDO modifica el estado de la mascota pero sigue en estado de hospitalización
 ENTONCES salta un error que no se puede cambiar el estado de la mascota hasta que no se actualice el estado de hospitalización. 
-
 18. Como administrador quiero modificar el informe de hospitalización de una mascota.
 - Positivo: DADO un administrador con id=1 que quiere modificar los datos de hospitalización de una mascota
 CUANDO actualiza el informe y pulsa el botón de confirmación
