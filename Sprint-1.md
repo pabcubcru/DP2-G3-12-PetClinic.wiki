@@ -53,48 +53,48 @@ Estas funcionalidades son; hospitalización, en la que como veterinario podrás 
 
 **HISTORIAS DE USUARIO**
 
-1. Como administrador quiero poder hacer un pedido.
+1. Como administrador quiero poder registrar un pedido. ✔
 - Positivo: DADO un administrador que quiere hacer un pedido con id = 1 
 CUANDO rellena los campos de proveedor y número de productos, selecciona el producto y la tienda y pulsa el botón de confirmación 
 ENTONCES le tiene que aparecer la página de vista del pedido.
 - Negativo: DADO un administrador que quiere hacer un pedido con id = 1 
 CUANDO rellena los campos de proveedor, pero deja en blanco el número de productos, selecciona el producto y la tienda y pulsa el botón de confirmación 
 ENTONCES salta un mensaje de error indicando que no puede dejar en blanco el número de productos.
-2. Como administrador quiero poder modificar el estado de un pedido a RECEIVED.
+2. Como administrador quiero poder modificar el estado de un pedido a RECEIVED. ✔
 - Positivo: DADO un administrador que quiere modificar el estado del pedido con id = 1,
 CUANDO pulsa el botón de Order Received
 ENTONCES se le muestra los detalles del pedido con id = 1 con el estado a RECEIVED.
 - Negativo: DADO un administrador que quiere modificar el estado del pedido con id = 1,
 CUANDO el estado del pedido ya está en RECEIVED y realiza la llamada para cambiarlo
 ENTONCES se redirige a la vista de error.
-3. Como administrador quiero añadir un producto nuevo a la tienda.
+3. Como administrador quiero añadir un producto nuevo a la tienda. ✔
 - Positivo: DADO un administrador que quiere añadir un producto nuevo
 CUANDO rellena los campos de nombre, precio y stock correctamente, y pulsa el botón de confirmación
 ENTONCES se le muestra la vista de detalles del producto.
 - Negativo: DADO un administrador que quiere añadir un producto nuevo
 CUANDO rellena los campos de nombre y precio correctamente pero deja el campo stock vacío y pulsa el botón de confirmación
 ENTONCES se le muestra la vista del formulario de ese producto con un error en el campo stock diciendo que no lo puede dejar vacío.
-4. Como administrador quiero poder aplicar un descuento a un producto.
+4. Como administrador quiero poder aplicar un descuento a un producto. ✔
 - Positivo: DADO un administrador que quiere aplicar un descuento a un producto con id=1,
 CUANDO entra en la vista del producto, pulsa el botón de crear descuento, rellena correctamente los campos de porcentaje, nombre, fecha inicio y fecha fin, y pulsa el botón de confirmación
 ENTONCES se le muestra la vista del producto con id=1 con el descuento creado y el precio con el descuento aplicado.
 - Negativo: DADO un administrador que quiere aplicar un descuento a un producto con id=1,
 CUANDO entra en la vista del producto, pulsa el botón de crear descuento, rellena correctamente los campos de porcentaje, nombre y fecha inicio pero deja en blanco fecha fin, y pulsa el botón de confirmación
 ENTONCES se le muestra la vista de creación del descuento con el error de que no puede dejar en blanco el campo de fecha fin.
-5. Como administrador quiero poder modificar el descuento de un producto.
+5. Como administrador quiero poder modificar el descuento de un producto. ✔ 
 - Positivo: DADO un administrador que quiere modificar un descuento con id=1 de un producto con id=1
 CUANDO en la vista de detalle del producto pulsa el botón de actualizar descuento, rellena correctamente los campos de porcentaje, fecha inicio y fecha fin y pulsa el botón de confirmación,
 ENTONCES se le redirige a la vista de detalle del producto con id=1.
 - Negativo:  DADO un administrador que quiere modificar un descuento con id=1 de un producto con id=1
 CUANDO en la vista de detalle del producto pulsa el botón de actualizar descuento, rellena correctamente los campos de porcentaje, fecha inicio pero deja en blanco el campo fecha fin y pulsa el botón de confirmación,
 ENTONCES se le redirige a la vista de modificación del descuento con id=1 mostrando el error de que no puede dejar en blanco el campo de fecha fin.
-6. Como administrador quiero poder modificar un producto.
+6. Como administrador quiero poder modificar un producto. ✔
 - Positivo: DADO un administrador que quiere modificar un producto con id=1
 CUANDO entra en la vista del producto pulsa el botón editar, rellena correctamente los campos de nombre, precio y stock y pulsa el botón de confirmación ENTONCES se le redirige a la vista del producto con id = 1.
 - Negativo: DADO un administrador que quiere modificar un producto con id=1
 CUANDO entra en la vista del producto pulsa el botón editar, rellena correctamente los campos de nombre y stock pero no  el campo precio y pulsa el botón de confirmación,
 ENTONCES se le muestra la vista de modificación del producto con el error de que no puede dejar en blanco el campo de precio.
-7. Como administrador quiero poder borrar un producto.
+7. Como administrador quiero poder borrar un producto. ✔
 - Positivo: DADO un administrador que quiere borrar un producto con id=1
 CUANDO el producto con id=1 no tiene ningún pedido “EN PROGRESO” y pulsa el botón de "Eliminar producto" desde la vista de detalles ENTONCES se le muestra la vista detalles de la tienda sin el producto eliminado.
 - Negativo: DADO un administrador que quiere borrar un producto con id=1
@@ -104,19 +104,17 @@ CUANDO el producto con id=1 tiene al menos un pedido “EN PROGRESO” y pulsa e
 CUANDO pulsa el botón de modificar tienda en la vista de detalle y rellena el campo nombre correctamente ENTONCES se le muestra la vista detalles de la tienda con id=1.
 - Negativo: DADO un administrador que quiere modificar una tienda con id=1
 CUANDO pulsa el botón de modificar tienda en la vista de detalle y deja en blanco el campo nombre ENTONCES se le muestra la vista de modificación de la tienda mostrando el error de que no puede dejar en blanco el campo nombre.
-9. Como administrador quiero cambiar el estado de un pedido a CANCELADO.
+9. Como administrador quiero cambiar el estado de un pedido a CANCELADO. ✔
 - Positivo: DADO un administrador que quiere cambiar el estado de un pedido con id=1 a CANCELADO
 CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido" y dicho pedido se hizo hace menos de 2 días ENTONCES se le muestra la vista detalles de la tienda sin el pedido eliminado.
 - Negativo: DADO un administrador que quiere cambiar el estado de un pedido con id=1 a CANCELADO
 CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido" y dicho pedido se hizo hace más de 2 días ENTONCES se le redirige a la vista de error.
-
 10. Como administrador quiero borrar un pedido.
 - Positivo: DADO un administrador que quiere borrar un pedido con id=1
 CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido" y dicho pedido tiene el estado CANCELADO d ENTONCES se le muestra la vista detalles de la tienda sin el pedido eliminado.
 - Negativo: DADO un administrador que quiere borrar un pedido con id=1
 CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido" y dicho pedido no tiene el estado CANCELADO ENTONCES se le redirige a la vista de error.
-
-11. Como administrador quiero registrar a una mascota en una hospitalización.
+11. Como administrador quiero registrar a una mascota en una hospitalización. ✔
 - Positivo: DADO un administrador con id=1 que quiere registrar a una mascota en una hospitalización
 CUANDO rellena los campos de fecha inicial, fecha final, estado hospitalización, diagnóstico, tratamiento y precio total y pulsa el botón de confirmación
 ENTONCES se registra correctamente la hospitalización y queda reflejada en el historial de la mascota.
@@ -134,7 +132,7 @@ ENTONCES puede ver el informe diario
 CUANDO accede a la aplicación, no se han actualizado los informes
 ENTONCES no puede ver un informe de salud de todas las mascotas hospitalizadas.
 
-14. Como administrador quiero registrar a una mascota en una estancia.
+14. Como administrador quiero registrar a una mascota en una estancia. ✔
 - Positivo: DADO un administrador que quiere registrar a una mascota en una estancia
 CUANDO rellena los campos de fecha inicial, fecha final, cuidados especiales y precio y pulsa el botón de confirmación
 ENTONCES se registra correctamente la estancia y queda reflejada en el historial de la mascota.
@@ -142,7 +140,7 @@ ENTONCES se registra correctamente la estancia y queda reflejada en el historial
 CUANDO rellena todos los campos pero la fecha de inicio es posterior a la fecha final y pulsa el botón de confirmación
 ENTONCES le salta un error que la fecha de inicio no puede ser posterior a la fecha final.
 
-15. Como administrador quiero editar una estancia.
+15. Como administrador quiero editar una estancia. ✔
 - Positivo: DADO un administrador que quiere editar una estancia
 CUANDO rellena los campos de fecha inicial, fecha final, cuidados especiales y precio y pulsa el botón de confirmación
 ENTONCES se registra correctamente la estancia y queda reflejada en el historial de la mascota.
@@ -152,7 +150,7 @@ ENTONCES le salta un error que la fecha de inicio no puede ser posterior a la fe
 
 16. 
 
-17. Como administrador quiero cambiar el estado de la mascota.
+17. Como administrador quiero cambiar el estado de la mascota. ✔
 - Positivo: DADO un administrador con id= 1 que quiere cambiar el estado de la mascota con id = 1
 CUANDO pulsa el botón de actualizar mascota y lo modifica  
 ENTONCES se le redirige a la vista de la mascota con id=1.
