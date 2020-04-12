@@ -122,15 +122,15 @@ ENTONCES se registra correctamente la hospitalización y queda reflejada en el h
 CUANDO rellena todos los campos pero la fecha de inicio es posterior a la fecha final y pulsa el botón de confirmación
 ENTONCES le salta un error que la fecha de inicio no puede ser posterior a la fecha final.
 
-12. 
+12. Como administrador quiero editar una hospitalización.
+- Positivo: DADO un administrador con id=1 que quiere modificar los datos de hospitalización de una mascota
+CUANDO actualiza el informe y pulsa el botón de confirmación
+ENTONCES avanza a la siguiente página.
+- Negativo:  DADO un administrador con id=1 que quiere modificar los datos de hospitalización de una mascota
+CUANDO actualiza el informe y no introduce los datos correctamente
+ENTONCES no se actualiza la información.
 
-13. Como administrador quiero un diagnóstico de todas las mascotas hospitalizadas.
-- Positivo: DADO un administrador que quiere conocer el estado de salud de todas las mascotas
-CUANDO accede a la aplicación
-ENTONCES puede ver el informe diario
-- Negativo:DADO un administrador que quiere conocer el estado de salud de todas las mascotas
-CUANDO accede a la aplicación, no se han actualizado los informes
-ENTONCES no puede ver un informe de salud de todas las mascotas hospitalizadas.
+13. 
 
 14. Como administrador quiero registrar a una mascota en una estancia. ✔
 - Positivo: DADO un administrador que quiere registrar a una mascota con id=1 en una estancia
@@ -156,23 +156,11 @@ ENTONCES se le redirige a la vista de la mascota con id=1 con el estado modifica
 - Negativo: DADO un administrador con id=1 que quiere cambiar el estado de la mascota con id=1
 CUANDO modifica el estado de la mascota pero sigue en estado de hospitalización
 ENTONCES salta un error que no se puede cambiar el estado de la mascota hasta que no se actualice el estado de hospitalización. 
-18. Como administrador quiero modificar el informe de hospitalización de una mascota.
-- Positivo: DADO un administrador con id=1 que quiere modificar los datos de hospitalización de una mascota
-CUANDO actualiza el informe y pulsa el botón de confirmación
-ENTONCES avanza a la siguiente página.
-- Negativo:  DADO un administrador con id=1 que quiere modificar los datos de hospitalización de una mascota
-CUANDO actualiza el informe y no introduce los datos correctamente
-ENTONCES no se actualiza la información.
+18. 
 
 19.
 
-20. Como administrador quiero conocer el número de mascotas de un cliente para poder ofrecerle descuentos.	
-- Positivo: DADO un administrador que quiere crear descuentos
-CUANDO un cliente tiene más de una mascota
-ENTONCES se aplica el descuento según el número de animales.
-- Negativo: DADO un administrador que quiere crear descuentos
-CUANDO un cliente no tiene ninguna mascota
-ENTONCES salta un mensaje de error indicando que no se pueden aplicar descuentos.
+20.
 
 **PLANIFICACIÓN SIGUIENTES SPRINTS**
 
