@@ -56,7 +56,7 @@ Estas funcionalidades son; hospitalización, en la que como veterinario podrás 
 1. Como administrador quiero poder registrar un pedido. ✔
 - Positivo: DADO un administrador que quiere hacer un pedido con id = 1 
 CUANDO rellena los campos de proveedor y número de productos, selecciona el producto y la tienda y pulsa el botón de confirmación 
-ENTONCES le tiene que aparecer la página de vista del pedido.
+ENTONCES se le redirige a la vista de detalles de la tienda con el pedido añadido.
 - Negativo: DADO un administrador que quiere hacer un pedido con id = 1 
 CUANDO rellena los campos de proveedor, pero deja en blanco el número de productos, selecciona el producto y la tienda y pulsa el botón de confirmación 
 ENTONCES salta un mensaje de error indicando que no puede dejar en blanco el número de productos.
@@ -72,7 +72,7 @@ ENTONCES se redirige a la vista de error.
 3. Como administrador quiero añadir un producto nuevo a la tienda. ✔
 - Positivo: DADO un administrador que quiere añadir un producto nuevo
 CUANDO rellena los campos de nombre, precio y stock correctamente, y pulsa el botón de confirmación
-ENTONCES se le muestra la vista de detalles del producto.
+ENTONCES se le muestra la vista de detalles de la tienda con el producto añadido.
 - Negativo: DADO un administrador que quiere añadir un producto nuevo
 CUANDO rellena los campos de nombre y precio correctamente pero deja el campo stock vacío y pulsa el botón de confirmación
 ENTONCES se le muestra la vista del formulario de ese producto con un error en el campo stock diciendo que no lo puede dejar vacío.
