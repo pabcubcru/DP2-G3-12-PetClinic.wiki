@@ -164,7 +164,13 @@ ENTONCES se actualiza correctamente la estancia con id=1 y se redirige a la vist
 CUANDO pulsa el botón de actualizar estancia, modifica el campo deseado sin dejar ninguno en blanco pero la fecha final es anterior a la fecha inicio y pulsa el botón de confirmación
 ENTONCES le salta un error que la fecha final no puede ser anterior a la fecha inicio.
 
-16. 
+16. Como administrador quiero poder borrar a una mascota.
+- Positivo: DADO un administrador con id= 1 
+CUANDO quiere borrar a una mascota con id = 1 y esa mascota no tiene asignada ninguna estancia u hospitalización y pulsa el botón de eliminar mascota
+ENTONCES se elimina correctamente la mascota.
+- Negativo: DADO un administrador con id= 1 
+CUANDO quiere borrar a una mascota con id = 1 y esa mascota tiene asignada alguna estancia u hospitalización y pulsa el botón de eliminar mascota
+ENTONCES salta un error porque no puede eliminar la mascota mientras tenga asignada una estancia u hospitalización.
 
 17. Como administrador quiero cambiar el estado de la mascota.
 - Positivo: DADO un administrador con id= 1 que quiere cambiar el estado de la mascota con id = 1
