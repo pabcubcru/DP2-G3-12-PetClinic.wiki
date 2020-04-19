@@ -132,7 +132,7 @@ ENTONCES se registra correctamente la hospitalización y queda reflejada en el h
 CUANDO rellena todos los campos pero la fecha de inicio es posterior a la fecha final y pulsa el botón de confirmación
 ENTONCES le salta un error que la fecha de inicio no puede ser posterior a la fecha final.
 
-12. Como administrador quiero editar una hospitalización.
+12. Como administrador quiero editar una hospitalización. ✔
 - Positivo: DADO un administrador con id=1 que quiere modificar los datos de hospitalización de una mascota
 CUANDO actualiza el informe y pulsa el botón de confirmación
 ENTONCES avanza a la siguiente página.
@@ -140,7 +140,7 @@ ENTONCES avanza a la siguiente página.
 CUANDO actualiza el informe y no introduce los datos correctamente
 ENTONCES no se actualiza la información.
 
-13. Como administrador quiero editar el estado de una hospitalización.
+13. Como administrador quiero editar el estado de una hospitalización. ✔
 - Positivo: DADO un administrador con id=1 que quiere modificar el estado de una mascota hospitalizada
 CUANDO actualiza el estado y pulsa el botón de guardar cambios
 ENTONCES se actualizan correctamente los datos.
@@ -172,13 +172,7 @@ ENTONCES se elimina correctamente la mascota.
 CUANDO quiere borrar a una mascota con id = 1 y esa mascota tiene asignada alguna estancia u hospitalización y pulsa el botón de eliminar mascota
 ENTONCES salta un error porque no puede eliminar la mascota mientras tenga asignada una estancia u hospitalización.
 
-17. Como administrador quiero cambiar el estado de la mascota.
-- Positivo: DADO un administrador con id= 1 que quiere cambiar el estado de la mascota con id = 1
-CUANDO pulsa el botón de actualizar mascota y selecciona el estado deseado  
-ENTONCES se le redirige a la vista de la mascota con id=1 con el estado modificado.
-- Negativo: DADO un administrador con id=1 que quiere cambiar el estado de la mascota con id=1
-CUANDO modifica el estado de la mascota pero sigue en estado de hospitalización
-ENTONCES salta un error que no se puede cambiar el estado de la mascota hasta que no se actualice el estado de hospitalización. 
+17. 
 
 18. 
 
