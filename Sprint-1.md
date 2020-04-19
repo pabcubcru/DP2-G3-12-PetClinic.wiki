@@ -140,13 +140,13 @@ ENTONCES avanza a la siguiente página.
 CUANDO actualiza el informe y no introduce los datos correctamente
 ENTONCES no se actualiza la información.
 
-13. Como administrador quiero editar el estado de una hospitalización. ✔
-- Positivo: DADO un administrador con id=1 que quiere modificar el estado de una mascota hospitalizada
-CUANDO actualiza el estado y pulsa el botón de guardar cambios
-ENTONCES se actualizan correctamente los datos.
-- Negativo: DADO un administrador con id=1 que quiere modificar el estado de una mascota hospitalizada
-CUANDO actualiza el estado de manera errónea y pulsa el botón de guardar cambios
-ENTONCES vuelve a la página de editar una hospitalización.
+13. Como administrador quiero eliminar una hospitalización. 
+- Positivo: DADO un administrador con id=1 que quiere eliminar una hospitalización con id=1
+CUANDO el estado de la hospitalización es "DISCHARGED" y pulsa el botón de eliminar 
+ENTONCES se elimina correctamente la hospitalización y se le redirige a la vista de detalle del dueño.
+- Negativo: DADO un administrador con id=1 que quiere eliminar una hospitalización con id=1
+CUANDO el estado de la hospitalización es "HOSPITALISED" y hace un get a la URL de eliminar la hospitalización
+ENTONCES se le redirige a la vista de error.
 
 14. Como administrador quiero registrar a una mascota en una estancia. ✔
 - Positivo: DADO un administrador que quiere registrar a una mascota con id=1 en una estancia
@@ -164,15 +164,21 @@ ENTONCES se actualiza correctamente la estancia con id=1 y se redirige a la vist
 CUANDO pulsa el botón de actualizar estancia, modifica el campo deseado sin dejar ninguno en blanco pero la fecha final es anterior a la fecha inicio y pulsa el botón de confirmación
 ENTONCES le salta un error que la fecha final no puede ser anterior a la fecha inicio.
 
-16. Como administrador quiero poder borrar a una mascota.
-- Positivo: DADO un administrador con id= 1 
-CUANDO quiere borrar a una mascota con id = 1 y esa mascota no tiene asignada ninguna estancia u hospitalización y pulsa el botón de eliminar mascota
-ENTONCES se elimina correctamente la mascota.
-- Negativo: DADO un administrador con id= 1 
-CUANDO quiere borrar a una mascota con id = 1 y esa mascota tiene asignada alguna estancia u hospitalización y pulsa el botón de eliminar mascota
-ENTONCES salta un error porque no puede eliminar la mascota mientras tenga asignada una estancia u hospitalización.
+16. Como administrador quiero poder borrar a una mascota.  ✔
+- Positivo: DADO un administrador con id= 1  que quiere borrar una mascota con id=1
+CUANDO la mascota tiene el estado a "HEALTHY" y pulsa el botón de eliminar
+ENTONCES se elimina correctamente la mascota y se le redirige a la vista de detalles del dueño.
+- Negativo: DADO un administrador con id= 1  que quiere borrar una mascota con id=1
+CUANDO la mascota tiene el estado a "SICK" y hace un get a la URL de eliminar la mascota
+ENTONCES se le redirige a la vista de error.
 
-17. 
+17. Como administrador quiero dar por finalizada una estancia. 
+- Positivo: DADO un administrador con id=1 que quiere dar por finalizada una estancia con id=1
+CUANDO pulsa el botón de finalizar estancia en la vista de detalles de la estancia
+ENTONCES la fecha de finalización se cambia a la fecha actual y se redirige a la vista de detalles del dueño.
+- Negativo: DADO un administrador con id=1 que quiere dar por finalizada una estancia con id=1
+CUANDO hace un get a la URL de dar por finalizada la estancia
+ENTONCES se redirige a la vista de error.
 
 18. 
 
