@@ -140,7 +140,7 @@ ENTONCES avanza a la siguiente página.
 CUANDO actualiza el informe y no introduce los datos correctamente
 ENTONCES no se actualiza la información.
 
-13. Como administrador quiero eliminar una hospitalización. 
+13. Como administrador quiero eliminar una hospitalización.  ✔ 
 - Positivo: DADO un administrador con id=1 que quiere eliminar una hospitalización con id=1
 CUANDO el estado de la hospitalización es "DISCHARGED" y pulsa el botón de eliminar 
 ENTONCES se elimina correctamente la hospitalización y se le redirige a la vista de detalle del dueño.
