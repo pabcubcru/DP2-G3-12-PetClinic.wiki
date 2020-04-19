@@ -74,8 +74,8 @@ ENTONCES se redirige a la vista de error.
 CUANDO rellena los campos de nombre, precio y stock correctamente, y pulsa el botón de confirmación
 ENTONCES se le muestra la vista de detalles de la tienda con el producto añadido.
 - Negativo: DADO un administrador que quiere añadir un producto nuevo
-CUANDO rellena los campos de nombre y precio correctamente pero deja el campo stock vacío y pulsa el botón de confirmación
-ENTONCES se le muestra la vista del formulario de ese producto con un error en el campo stock diciendo que no lo puede dejar vacío.
+CUANDO rellena los campos de stock y precio correctamente pero el nombre es duplicado y pulsa el botón de confirmación
+ENTONCES se le muestra la vista del formulario de ese producto con un error en el campo nombre diciendo que ese nombre ya existe.
 
 4. Como administrador quiero poder aplicar un descuento a un producto. ✔
 - Positivo: DADO un administrador que quiere aplicar un descuento a un producto con id=1,
