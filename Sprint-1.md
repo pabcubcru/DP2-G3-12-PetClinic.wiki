@@ -58,8 +58,8 @@ Estas funcionalidades son; hospitalización, en la que como veterinario podrás 
 CUANDO rellena los campos de proveedor y número de productos, selecciona el producto y la tienda y pulsa el botón de confirmación 
 ENTONCES se le redirige a la vista de detalles de la tienda con el pedido añadido.
 - Negativo: DADO un administrador que quiere hacer un pedido con id = 1 
-CUANDO rellena los campos de proveedor, pero deja en blanco el número de productos, selecciona el producto y la tienda y pulsa el botón de confirmación 
-ENTONCES salta un mensaje de error indicando que no puede dejar en blanco el número de productos.
+CUANDO rellena los campos de proveedor, pero el número de productos es 0, selecciona el producto y la tienda y pulsa el botón de confirmación 
+ENTONCES salta un mensaje de error indicando que el número de productos tiene que ser como mínimo 1.
 
 2. Como administrador quiero poder modificar el estado de un pedido a RECEIVED. ✔
 - Positivo: DADO un administrador que quiere modificar el estado del pedido con id = 1,
