@@ -172,7 +172,7 @@ ENTONCES se elimina correctamente la mascota y se le redirige a la vista de deta
 CUANDO la mascota tiene el estado a "SICK" y hace un get a la URL de eliminar la mascota
 ENTONCES se le redirige a la vista de error.
 
-17. Como administrador quiero dar por finalizada una estancia. 
+17. Como administrador quiero dar por finalizada una estancia. ✔
 - Positivo: DADO un administrador con id=1 que quiere dar por finalizada una estancia con id=1
 CUANDO pulsa el botón de finalizar estancia en la vista de detalles de la estancia
 ENTONCES la fecha de finalización se cambia a la fecha actual y se redirige a la vista de detalles del dueño.
