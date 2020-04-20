@@ -106,7 +106,7 @@ CUANDO el producto con id=1 no tiene ningún pedido “EN PROGRESO” y pulsa el
 - Negativo: DADO un administrador que quiere borrar un producto con id=1
 CUANDO el producto con id=1 tiene al menos un pedido “EN PROGRESO” y pulsa el botón de "Eliminar producto" desde la vista de detalles ENTONCES se le redirige a la vista de error.
 
-8. Como administrador quiero modificar una tienda.
+8. Como administrador quiero modificar una tienda. ✔
 - Positivo: DADO un administrador que quiere modificar una tienda con id=1
 CUANDO pulsa el botón de modificar tienda en la vista de detalle y rellena el campo nombre correctamente ENTONCES se le muestra la vista detalles de la tienda con id=1.
 - Negativo: DADO un administrador que quiere modificar una tienda con id=1
