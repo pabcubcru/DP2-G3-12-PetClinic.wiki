@@ -118,7 +118,7 @@ CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido"
 - Negativo: DADO un administrador que quiere cambiar el estado de un pedido con id=1 a CANCELADO
 CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido" y dicho pedido se hizo hace más de 2 días ENTONCES se le redirige a la vista de error.
 
-10. Como administrador quiero borrar un pedido.
+10. Como administrador quiero borrar un pedido. ✔
 - Positivo: DADO un administrador que quiere borrar un pedido con id=1
 CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido" y dicho pedido tiene el estado CANCELADO d ENTONCES se le muestra la vista detalles de la tienda sin el pedido eliminado.
 - Negativo: DADO un administrador que quiere borrar un pedido con id=1
