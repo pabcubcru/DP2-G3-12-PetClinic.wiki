@@ -137,7 +137,7 @@ ENTONCES le salta un error que la fecha de inicio no puede ser posterior a la fe
 CUANDO actualiza el informe y pulsa el botón de confirmación
 ENTONCES avanza a la siguiente página.
 - Negativo:  DADO un administrador con id=1 que quiere modificar los datos de hospitalización de una mascota
-CUANDO actualiza el informe y no introduce los datos correctamente
+CUANDO actualiza el informe e introduce el campo precio en negativo lanza un error y
 ENTONCES no se actualiza la información.
 
 13. Como administrador quiero eliminar una hospitalización.  ✔ 
