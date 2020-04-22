@@ -129,8 +129,8 @@ CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido"
 CUANDO rellena los campos de fecha inicial, fecha final, estado hospitalización, diagnóstico, tratamiento y precio total y pulsa el botón de confirmación
 ENTONCES se registra correctamente la hospitalización y queda reflejada en el historial de la mascota.
 - Negativo: DADO un administrador que quiere registrar a su mascota en una estancia con 
-CUANDO rellena todos los campos pero la fecha de inicio es posterior a la fecha final y pulsa el botón de confirmación
-ENTONCES le salta un error que la fecha de inicio no puede ser posterior a la fecha final.
+CUANDO no rellena alguno de los campos requeridos
+ENTONCES salta un error que indica que no puede dejar el campo vacío.
 
 12. Como administrador quiero editar una hospitalización. ✔
 - Positivo: DADO un administrador con id=1 que quiere modificar los datos de hospitalización de una mascota
