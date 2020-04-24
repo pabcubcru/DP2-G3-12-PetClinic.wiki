@@ -63,7 +63,7 @@ ENTONCES salta un mensaje de error indicando que el número de productos tiene q
 
 2. Como administrador quiero poder modificar el estado de un pedido a RECEIVED. ✔
 - Positivo: DADO un administrador que quiere modificar el estado del pedido con id = 1,
-CUANDO pulsa el botón de Order Received
+CUANDO pulsa el botón de Order Received desde la vista de detalles del pedido
 ENTONCES se le muestra los detalles del pedido con id = 1 con el estado a RECEIVED.
 - Negativo: DADO un administrador que quiere modificar el estado del pedido con id = 1,
 CUANDO el estado del pedido ya está en RECEIVED y realiza la llamada para cambiarlo
