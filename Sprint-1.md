@@ -180,7 +180,7 @@ ENTONCES la fecha de finalización se cambia a la fecha actual y se redirige a l
 CUANDO hace un get a la URL de dar por finalizada la estancia
 ENTONCES se redirige a la vista de error.
 
-18. 
+18. Como administrador quiero borrar un descuento aplicado a un producto.
 
 19.
 
