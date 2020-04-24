@@ -133,12 +133,12 @@ CUANDO rellena los campos de tratamiento y diagnóstico pero no el precio total 
 ENTONCES salta un error que indica que no puede dejar el campo precio total vacío.
 
 12. Como administrador quiero editar una hospitalización. ✔
-- Positivo: DADO un administrador con id=1 que quiere modificar los datos de hospitalización de una mascota
-CUANDO actualiza el informe y pulsa el botón de confirmación
-ENTONCES avanza a la siguiente página.
-- Negativo:  DADO un administrador con id=1 que quiere modificar los datos de hospitalización de una mascota
-CUANDO actualiza el informe e introduce el campo precio en negativo lanza un error y
-ENTONCES no se actualiza la información.
+- Positivo: DADO un administrador con id=1 que quiere modificar los datos de hospitalización de una mascota con id=1
+CUANDO actualiza la información sin dejar ningún campo en blanco y pulsa el botón de confirmación
+ENTONCES se le redirige a la vista de detalles del dueño de la mascota con id=1.
+- Negativo:  DADO un administrador con id=1 que quiere modificar los datos de hospitalización de una mascota con id=1
+CUANDO actualiza el informe e introduce el campo precio en negativo lanza un error y pulsa el botón de confirmación
+ENTONCES le salta un error que indica que el precio no puede ser negativo.
 
 13. Como administrador quiero eliminar una hospitalización.  ✔ 
 - Positivo: DADO un administrador con id=1 que quiere eliminar una hospitalización con id=1
