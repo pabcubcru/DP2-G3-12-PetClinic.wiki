@@ -125,10 +125,10 @@ CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido"
 CUANDO en la vista de detalles del producto pulsa el botón de "Eliminar pedido" y dicho pedido no tiene el estado CANCELADO ENTONCES se le redirige a la vista de error.
 
 11. Como administrador quiero registrar a una mascota en una hospitalización. ✔
-- Positivo: DADO un administrador con id=1 que quiere registrar a una mascota en una hospitalización
+- Positivo: DADO un administrador con id=1 que quiere registrar a una mascota con id=1 en una hospitalización
 CUANDO rellena los campos de diagnóstico, tratamiento y precio total y pulsa el botón de confirmación
 ENTONCES se registra correctamente la hospitalización, queda reflejada en el historial de la mascota y el estado de la mascota cambia a 'SICK'.
-- Negativo: DADO un administrador que quiere registrar a su mascota en una estancia con 
+- Negativo: DADO un administrador con id=1 que quiere registrar a una mascota con id=1 en una hospitalización
 CUANDO no rellena los campos de tratamiento y diagnóstico pero no el precio total y pulsa el botón de confirmación
 ENTONCES salta un error que indica que no puede dejar el campo precio total vacío.
 
