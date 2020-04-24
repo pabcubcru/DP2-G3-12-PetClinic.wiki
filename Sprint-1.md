@@ -54,11 +54,11 @@ Estas funcionalidades son; hospitalización, en la que como veterinario podrás 
 **HISTORIAS DE USUARIO**
 
 1. Como administrador quiero poder registrar un pedido. ✔
-- Positivo: DADO un administrador que quiere hacer un pedido con id = 1 
-CUANDO rellena los campos de proveedor y número de productos, selecciona el producto y la tienda y pulsa el botón de confirmación 
+- Positivo: DADO un administrador con id=1 que quiere hacer un pedido 
+CUANDO rellena los campos de proveedor y número de productos, selecciona el producto y pulsa el botón de confirmación 
 ENTONCES se le redirige a la vista de detalles de la tienda con el pedido añadido.
 - Negativo: DADO un administrador que quiere hacer un pedido con id = 1 
-CUANDO rellena los campos de proveedor, pero el número de productos es 0, selecciona el producto y la tienda y pulsa el botón de confirmación 
+CUANDO rellena los campos de proveedor, pero el número de productos es 0, selecciona el producto y pulsa el botón de confirmación 
 ENTONCES salta un mensaje de error indicando que el número de productos tiene que ser como mínimo 1.
 
 2. Como administrador quiero poder modificar el estado de un pedido a RECEIVED. ✔
@@ -70,10 +70,10 @@ CUANDO el estado del pedido ya está en RECEIVED y realiza la llamada para cambi
 ENTONCES se redirige a la vista de error.
 
 3. Como administrador quiero añadir un producto nuevo a la tienda. ✔
-- Positivo: DADO un administrador que quiere añadir un producto nuevo
+- Positivo: DADO un administrador con id=1 que quiere añadir un producto nuevo
 CUANDO rellena los campos de nombre, precio y stock correctamente, y pulsa el botón de confirmación
 ENTONCES se le muestra la vista de detalles de la tienda con el producto añadido.
-- Negativo: DADO un administrador que quiere añadir un producto nuevo
+- Negativo: DADO un administrador con id=1 que quiere añadir un producto nuevo
 CUANDO rellena los campos de stock y precio correctamente pero el nombre es duplicado y pulsa el botón de confirmación
 ENTONCES se le muestra la vista del formulario de ese producto con un error en el campo nombre diciendo que ese nombre ya existe.
 
