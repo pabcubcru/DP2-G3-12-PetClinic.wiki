@@ -181,6 +181,10 @@ CUANDO hace un get a la URL de dar por finalizada la estancia
 ENTONCES se redirige a la vista de error.
 
 18. Como administrador quiero borrar un descuento aplicado a un producto.
+- Positivo: DADO un administrador con id=1 que quiere borrar un descuento con id =1 aplicado a un producto con id=1 
+CUANDO en la vista de detalles del producto pulsa el botón de eliminar descuento ENTONCES se le redirige a la vista de detalles del producto sin el descuento.
+- Negativo: DADO un administrador con id=1 que quiere borrar un descuento con id =1 aplicado a un producto con id=1 
+CUANDO se hace la llamada para borrar un descuento con id=2, pero ese descuento no existe ENTONCES se le redirige a la vista de error.
 
 19.
 
