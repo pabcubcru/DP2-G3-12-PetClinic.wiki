@@ -187,8 +187,8 @@ CUANDO en la vista de detalles del producto pulsa el botón de eliminar descuent
 CUANDO se hace la llamada para borrar un descuento con id=2, pero ese descuento no existe ENTONCES se le redirige a la vista de error.
 
 19. Como administrador quiero eliminar una estancia. 
-- Positivo: DADO un administrador con id=1 que quiere eliminar una estancia con id=1
-CUANDO se  pulsa el botón de eliminar 
+- Positivo: DADO un administrador con id=1 que quiere eliminar una estancia con id=1 
+CUANDO la estancia no está activa y se  pulsa el botón de eliminar 
 ENTONCES se elimina correctamente la estancia y se le redirige a la vista de detalle del dueño.
 - Negativo: DADO un administrador con id=1 que quiere eliminar una estancia con id=1
 CUANDO se hace un get a la URL de eliminar la estancia que no existe 
