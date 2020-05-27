@@ -194,13 +194,12 @@ ENTONCES se elimina correctamente la estancia y se le redirige a la vista de det
 CUANDO esa estancia está activa y se hace un get a la URL de eliminar dicha estancia 
 ENTONCES se le redirige a la vista de error.
 
-20. Como administrador quiero añadir un nuevo veterinario.
-- Positivo: DADO un administrador con id=1 que quiere crear una veterinario 
-CUANDO rellena los campos correctamente y se pulsa el botón de crear.
-ENTONCES se crea correctamente el veterinario y se le redirige a la vista de veterinarios.
-- Negativo: DADO un administrador con id=1 que quiere crear una veterinario 
-CUANDO deja algún campo vacío
-ENTONCES se le redirige al formulario de creación.
+20. Como administrador quiero borrar un veterinario.
+- Positivo: DADO un administrador con id=1 que quiere borrar un veterinario con id=1
+CUANDO pulsa el botón de eliminar
+ENTONCES se borra correctamente el veterinario.
+- Negativo: DADO un administrador con id=1 que quiere borrar un veterinario con id=1
+CUANDO se hace la llamada para borrar un veterinario con id=2, pero ese veterinario no existe ENTONCES se le redirige a la vista de error.
 
 **PLANIFICACIÓN SIGUIENTES SPRINTS**
 
